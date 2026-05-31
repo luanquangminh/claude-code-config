@@ -1,0 +1,27 @@
+# Personal / session / runtime data — NEVER commit
+projects/
+shell-snapshots/
+history.jsonl
+debug/
+cache/
+file-history/
+paste-cache/
+sessions/
+session-env/
+tasks/
+todos/
+teams/
+telemetry/
+ide/
+backups/
+stats-cache.json
+mcp-needs-auth-cache.json
+.update.lock
+.last-cleanup
+.claude/plans/
+plugins/cache/
+plugins/data/
+plugins/marketplaces/
+plugins/install-counts-cache.json
+.DS_Store
+__pycache__/
